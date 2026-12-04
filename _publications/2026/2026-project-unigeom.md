@@ -2,7 +2,8 @@
 title: "UniGeom: Shared Geometry for World Models"
 date: 2026-11-27 12:01:00 +0800
 selected: true
-cover: /assets/images/publications/unigeom-readme-demo.webp
+cover: /assets/images/publications/unigeom-demo-poster.webp
+cover_video: /assets/images/publications/unigeom-demo-cover.mp4
 cover_width: 480
 cover_height: 250
 pub: "Research project"

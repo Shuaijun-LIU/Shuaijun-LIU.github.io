@@ -2,7 +2,8 @@
 title: "Beyond Pointwise Accuracy: Temporal Error Structure in Robot Action Tokenization"
 date: 2026-11-27 12:02:00 +0800
 selected: true
-cover: /assets/images/publications/carryq-readme-demo.webp
+cover: /assets/images/publications/carryq-demo-poster.webp
+cover_video: /assets/images/publications/carryq-demo-cover.mp4
 cover_width: 480
 cover_height: 296
 pub: "Research project"
