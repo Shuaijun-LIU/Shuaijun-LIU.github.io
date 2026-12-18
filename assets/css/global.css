@@ -162,6 +162,10 @@ div.lazy {
     min-height: 80px;
 }
 
+.publication-details > p > i:has(+ .badge-publication) {
+    margin-inline-end: 0.3125rem;
+}
+
 .badge-publication {
     font-size: 100%;
 }
