@@ -3,6 +3,7 @@ title: "D-JEPA: A Decision-Aligned Latent World Model"
 date: 2026-11-27 12:01:30 +0800
 selected: true
 cover: /assets/images/publications/d-jepa-overview.webp
+cover_animation: /assets/images/publications/d-jepa-overview.svg
 cover_width: 1400
 cover_height: 959
 pub: "International Conference on Learning Representations"

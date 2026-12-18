@@ -8,7 +8,12 @@
             <img src="{{ item.cover | relative_url }}" alt="{{ item.title | escape }}">
         </video>
         {% else %}
+        {% if item.cover_animation %}
+        <picture>
+            <source media="(prefers-reduced-motion: no-preference)" srcset="{{ item.cover_animation | relative_url }}">
+        {% endif %}
         <img src="{{ item.cover | relative_url }}" alt="{{ item.title | escape }}" class="publication-cover rounded-sm" loading="lazy" decoding="async"{% if item.cover_width and item.cover_height %} width="{{ item.cover_width }}" height="{{ item.cover_height }}"{% endif %}>
+        {% if item.cover_animation %}</picture>{% endif %}
         {% endif %}
     </div>
     {% endif %}

@@ -6,7 +6,7 @@ cover: /assets/images/publications/holistic-uav-network.webp
 cover_width: 718
 cover_height: 814
 pub: "Computer Networks, 277, 112064"
-pub_date: "2026"
+pub_last: ' <span class="badge badge-pill badge-publication badge-primary"><i>COMNET</i> 2026</span>'
 abstract: >-
   Optimizes flight and computing decisions together for a UAV that acts as both a relay and a fog node. The framework couples adaptive attitude control with safe 3D routing, resource allocation, and task placement, so flight behavior informs the delay and energy costs of offloading. FEAR-PID stabilizes the quadrotor across flight phases, while ACS-DS decouples trajectory decisions and uses a safety value to guide search over varying terrain. A modified particle swarm optimizer assigns incoming tasks. In simulation, ACS-DS with adaptive attitude control reduces the combined latency and energy cost by 48.1% relative to conventional ACS.
 authors:
