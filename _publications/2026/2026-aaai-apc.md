@@ -2,9 +2,9 @@
 title: "Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation"
 date: 2026-10-06 12:00:20 +0800
 selected: false
-cover: /assets/images/publications/apc-foresight.webp
-cover_width: 1215
-cover_height: 1240
+cover: /assets/images/publications/apc-figure2.webp
+cover_width: 1512
+cover_height: 870
 pub: "AAAI Conference on Artificial Intelligence"
 pub_last: ' <span class="badge badge-pill badge-publication badge-primary"><i>AAAI</i> 2027</span>'
 abstract: >-
